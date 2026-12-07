@@ -93,7 +93,6 @@ godot --headless --path game --quit-after 100000 res://tests/match_check.tscn
 ## 授权与声明
 
 - **代码**：MIT License（见 [LICENSE](LICENSE)）
-- **美术 / 音效 / 音乐**：全部由程序生成，未使用任何第三方素材
 - **同人声明**：本项目是《苍之彼方的四重奏》(Aokana) 的非官方同人作品，
   与原作版权方无关联，**不用于商业用途**；未使用任何官方素材。
   相关名称与设定归其版权方所有。若版权方有异议，将立即下架。
